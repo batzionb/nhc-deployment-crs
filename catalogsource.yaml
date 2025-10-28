@@ -1,0 +1,8 @@
+apiVersion: operators.coreos.com/v1alpha1
+kind: CatalogSource
+metadata:
+  name: nhc-catalog-258-419
+  namespace: openshift-marketplace
+spec:
+  sourceType: grpc
+  image: quay.io/redhat-user-workloads/rhwa-tenant/rhwa-fbc/rhwa-fbc-419@sha256:639d720cc25b44580e71a05051918f0ca384c95a9d378d1bd2d22fcb8b7bb843 
